@@ -32,7 +32,7 @@ Proyecto 1DAW programación con **Unity** y **C#**. Consigue oro a base de clics
 | **Clicker** | El juego principal de duendes y edificios |
 | **Carrera** | Carrera de criaturas mitológicas: **Dragón vs Fénix** (entrada: 100 monedas) |
 | **BlackJack** | Blackjack con baraja y fichas (entrada: 1000 monedas) |
-| **Tragaperras** | Máquina tragaperras | Este no va, porque no me dio tiempo.
+| **Tragaperras** | Máquina tragaperras (no funciona, no me dio tiempo) |
 
 ## 🛠️ Aspectos técnicos
 
