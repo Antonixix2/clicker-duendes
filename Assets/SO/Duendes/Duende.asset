@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d70fd78ef3b82444cb2a36b50eae1c92, type: 3}
+  m_Name: Duende
+  m_EditorClassIdentifier: 
+  DuendeName: Duende
+  DuendeBasePrecio: 25
+  DuendeMultPrecio: 1.2
+  DuendePoder: 0.1
