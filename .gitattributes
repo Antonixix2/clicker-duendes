@@ -20,3 +20,7 @@
 *.mp3  binary
 *.wav  binary
 *.ogg  binary
+
+# TextMesh Pro es una librería de Unity, no código propio:
+# que no cuente en la barra de lenguajes de GitHub
+Assets/TextMesh[[:space:]]Pro/** linguist-vendored
