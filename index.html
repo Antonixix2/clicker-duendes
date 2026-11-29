@@ -115,8 +115,17 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "1280px";
-        fullscreenContainer.style.height = "720px";
+        // Ajustar el juego (16:9) al tamaño de la ventana, sin pasarse de 1280x720
+        function ajustarTamano() {
+          var footer = 40;
+          var ancho = Math.min(window.innerWidth, (window.innerHeight - footer) * 16 / 9, 1280);
+          fullscreenContainer.style.width = Math.floor(ancho) + "px";
+          fullscreenContainer.style.height = Math.floor(ancho * 9 / 16) + "px";
+        }
+        ajustarTamano();
+        window.addEventListener("resize", ajustarTamano);
+        document.body.style.background = "#231F20";
+        document.body.style.overflow = "hidden";
       }
 
 
