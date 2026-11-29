@@ -6,6 +6,9 @@ Proyecto 1DAW programación con **Unity** y **C#**. Consigue oro a base de clics
 
 No hace falta instalar nada: funciona en Chrome, Edge o Firefox desde el ordenador. Puede tardar unos segundos en cargar la primera vez.
 
+![Menú principal](docs/menu.jpg)
+![Pantalla del clicker](docs/clicker.jpg)
+
 ## 🎮 Cómo se juega
 
 - **Haz clic** para generar monedas de oro.
@@ -18,14 +21,14 @@ No hace falta instalar nada: funciona en Chrome, Edge o Firefox desde el ordenad
   | Duende Albino | 120 | ×1.4 |
   | Taladradora Duende | 200 | ×1.5 |
 
-- **Construye edificios** para guardar más oro. Si el almacén está lleno, no puedes acumular más:
+- **Cambia oro por gemas** en el mercado. El tiempo avanza por días de la semana y cada semana la cotización cambia de forma aleatoria, entre 20 y 50 monedas por gema.
+- **Construye edificios con gemas** para guardar más oro. Si el almacén está lleno, no puedes acumular más:
 
-  | Edificio | Precio base | Espacio extra |
+  | Edificio | Precio base (gemas) | Espacio extra |
   |---|---|---|
   | Almacén | 20 | +50 |
   | Banco | 50 | +100 |
 
-- **Cambia oro por gemas** en el mercado. El tiempo avanza por días de la semana y cada semana la cotización cambia de forma aleatoria, entre 20 y 50 monedas por gema.
 - **La partida se guarda sola** (con `PlayerPrefs`) al cambiar de escena y al cerrar o pausar el juego.
 
 ## 🎰 Minijuegos
