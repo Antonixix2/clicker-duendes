@@ -2,6 +2,10 @@
 
 Proyecto 1DAW programación con **Unity** y **C#**. Consigue oro a base de clics, contrata duendes que trabajan por ti, amplía tu almacén y gasta lo que ganes en los minijuegos del casino.
 
+### [▶️ Jugar en el navegador](https://antonixix2.github.io/clicker-duendes/)
+
+No hace falta instalar nada: funciona en Chrome, Edge o Firefox desde el ordenador. Puede tardar unos segundos en cargar la primera vez.
+
 ## 🎮 Cómo se juega
 
 - **Haz clic** para generar monedas de oro.
