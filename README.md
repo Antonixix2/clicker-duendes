@@ -1,6 +1,6 @@
 # 🧝 Clicker de Duendes
 
-Juego *idle/clicker* en 2D hecho con **Unity** y **C#**. Consigue oro a base de clics, contrata duendes que trabajan por ti, amplía tu almacén y gasta lo que ganes en los minijuegos del casino.
+Proyecto 1DAW programación con **Unity** y **C#**. Consigue oro a base de clics, contrata duendes que trabajan por ti, amplía tu almacén y gasta lo que ganes en los minijuegos del casino.
 
 ## 🎮 Cómo se juega
 
@@ -32,7 +32,7 @@ Juego *idle/clicker* en 2D hecho con **Unity** y **C#**. Consigue oro a base de 
 | **Clicker** | El juego principal de duendes y edificios |
 | **Carrera** | Carrera de criaturas mitológicas: **Dragón vs Fénix** (entrada: 100 monedas) |
 | **BlackJack** | Blackjack con baraja y fichas (entrada: 1000 monedas) |
-| **Tragaperras** | Máquina tragaperras |
+| **Tragaperras** | Máquina tragaperras | Este no va, porque no me dio tiempo.
 
 ## 🛠️ Aspectos técnicos
 
@@ -65,6 +65,3 @@ Assets/
 └── animaciones/  Animaciones
 ```
 
-## 👤 Autor
-
-Hecho por **Antonixix2**.
